@@ -1,0 +1,11 @@
+Car_Name,Year,Present_Price,Kms_Driven,Fuel_Type,Seller_Type,Transmission,Owner,Selling_Price
+Swift,2018,6.5,25000,Petrol,Dealer,Manual,0,5.8
+Baleno,2019,7.2,18000,Petrol,Dealer,Manual,0,6.5
+City,2017,10.5,35000,Petrol,Dealer,Manual,0,8.9
+Creta,2020,15.8,12000,Diesel,Dealer,Manual,0,14.5
+i20,2018,7.8,22000,Petrol,Dealer,Manual,0,6.9
+Verna,2019,11.5,28000,Diesel,Dealer,Manual,0,9.8
+Innova,2016,18.5,60000,Diesel,Dealer,Manual,1,14.8
+Fortuner,2021,35.5,10000,Diesel,Dealer,Automatic,0,33.5
+Alto,2017,4.2,45000,Petrol,Individual,Manual,0,3.5
+WagonR,2018,5.1,30000,Petrol,Individual,Manual,0,4.3
